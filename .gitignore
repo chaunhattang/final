@@ -1,35 +1,52 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
+# Node / React Native dependencies (Bắt buộc phải có để không đẩy thư viện lên Git)
+node_modules/
+npm-debug.log
+yarn-error.log
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Metro / Expo / Watchman cache
+.metro-health-check*
+.expo/
+.watchmanconfig
 
-# Log/OS Files
-*.log
+# Environment variables
+.env
+.env.local
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
+# Android / Gradle build files
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
 *.apk
+*.aab
+*.ap_
+*.dex
+*.class
 output-metadata.json
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+# Keystore & Profiling
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
 *.hprof
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# iOS (nếu có)
+ios/Pods/
+ios/build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# LƯU Ý: KHÔNG thêm google-services.json vào đây để Git đẩy file này lên nộp bài
