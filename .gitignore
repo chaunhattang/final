@@ -50,3 +50,5 @@ ios/build/
 xcuserdata/
 
 # LƯU Ý: KHÔNG thêm google-services.json vào đây để Git đẩy file này lên nộp bài
+
+service-account-key.json
